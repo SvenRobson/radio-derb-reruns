@@ -152,6 +152,26 @@
    "mime": "audio/mpeg",
    "length": 24299012,
    "pubDate": "Sat, 14 Nov 2026 09:46:44 +0000"
+  },
+  {
+   "date": "2012-10-06",
+   "guid": "radio-derb-rerun-2012-10-06-c1",
+   "title": "Oct 6, 2012: Romney defeats Obama on points, Single white women hate Romney, Romney \u2665 illegals\u2026",
+   "topics": [
+    "Romney defeats Obama on points",
+    "Single white women hate Romney",
+    "Romney \u2665 illegals",
+    "George Zimmerman sues NBC",
+    "One cheer for the Serbs",
+    "Border Patrol agent killed by invaders",
+    "Grass theft",
+    "Eaten by hogs"
+   ],
+   "page": "https://www.johnderbyshire.com/Opinions/RadioDerb/2012-10-06.html",
+   "audio": "https://www.johnderbyshire.com/Opinions/RadioDerb/SoundFiles/2012-10-06.mp3",
+   "mime": "audio/mpeg",
+   "length": 27804299,
+   "pubDate": "Sat, 21 Nov 2026 10:36:39 +0000"
   }
  ],
  "skipped": [],
@@ -163,6 +183,7 @@
   "2024-08-30",
   "2012-05-04",
   "2016-08-19",
-  "2009-01-16"
+  "2009-01-16",
+  "2012-10-06"
  ]
 }
