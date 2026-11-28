@@ -172,6 +172,27 @@
    "mime": "audio/mpeg",
    "length": 27804299,
    "pubDate": "Sat, 21 Nov 2026 10:36:39 +0000"
+  },
+  {
+   "date": "2015-06-13",
+   "guid": "radio-derb-rerun-2015-06-13-c1",
+   "title": "Jun 13, 2015: Israel-ISIS issues, The Philippines:  Shall we return?, World Policeman hangs up nightstick\u2026",
+   "topics": [
+    "Israel-ISIS issues",
+    "The Philippines:  Shall we return?",
+    "World Policeman hangs up nightstick",
+    "Those damn dots",
+    "Generation Snowflake",
+    "Why we can't have nice things",
+    "International Lolita Day",
+    "Not a microaggression",
+    "Leaks in the Narrative"
+   ],
+   "page": "https://www.johnderbyshire.com/Opinions/RadioDerb/2015-06-13.html",
+   "audio": "https://www.johnderbyshire.com/Opinions/RadioDerb/SoundFiles/2015-06-13.mp3",
+   "mime": "audio/mpeg",
+   "length": 33168324,
+   "pubDate": "Sat, 28 Nov 2026 11:18:18 +0000"
   }
  ],
  "skipped": [],
@@ -184,6 +205,7 @@
   "2012-05-04",
   "2016-08-19",
   "2009-01-16",
-  "2012-10-06"
+  "2012-10-06",
+  "2015-06-13"
  ]
 }
