@@ -193,6 +193,32 @@
    "mime": "audio/mpeg",
    "length": 33168324,
    "pubDate": "Sat, 28 Nov 2026 11:18:18 +0000"
+  },
+  {
+   "date": "2010-06-04",
+   "guid": "radio-derb-rerun-2010-06-04-c1",
+   "title": "Jun 4, 2010: Gaza love boat, bizarro version, Gaza love boat, real world version, Gaza love boat, Stephen Walt version\u2026",
+   "topics": [
+    "Gaza love boat, bizarro version",
+    "Gaza love boat, real world version",
+    "Gaza love boat, Stephen Walt version",
+    "The Stupid Party",
+    "Oil spill silver lining",
+    "Oil spill: nukes & movies",
+    "Tale of two counties",
+    "Arizona round-up",
+    "News of the arts",
+    "Workin' on the railroad",
+    "Obama's other scofflaw relative",
+    "News from Derbyshire",
+    "Sportsmanship when it hurts",
+    "D'Brickashaw meets the President"
+   ],
+   "page": "https://www.johnderbyshire.com/Opinions/RadioDerb/2010-06-04.html",
+   "audio": "https://www.johnderbyshire.com/Opinions/RadioDerb/SoundFiles/2010-06-04.mp3",
+   "mime": "audio/mpeg",
+   "length": 24699339,
+   "pubDate": "Sat, 05 Dec 2026 11:28:06 +0000"
   }
  ],
  "skipped": [],
@@ -206,6 +232,7 @@
   "2016-08-19",
   "2009-01-16",
   "2012-10-06",
-  "2015-06-13"
+  "2015-06-13",
+  "2010-06-04"
  ]
 }
