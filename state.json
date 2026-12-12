@@ -219,6 +219,29 @@
    "mime": "audio/mpeg",
    "length": 24699339,
    "pubDate": "Sat, 05 Dec 2026 11:28:06 +0000"
+  },
+  {
+   "date": "2010-06-18",
+   "guid": "radio-derb-rerun-2010-06-18-c1",
+   "title": "Jun 18, 2010: Gulf oil spill: President's TV address, Gulf oil spill: How do we stop it?, Gulf oil spill: The anti-capitalist crusade\u2026",
+   "topics": [
+    "Gulf oil spill: President's TV address",
+    "Gulf oil spill: How do we stop it?",
+    "Gulf oil spill: The anti-capitalist crusade",
+    "Afghanistan's riches",
+    "Illegal-alien Harvard student",
+    "Teen sailor has spunk",
+    "Bailing out states & cities",
+    "Gaddafy compensates IRA victims",
+    "Arizona Gov. Brewer replies to Holder",
+    "Advice to BP on oil spill",
+    "Let's do it, Utah!"
+   ],
+   "page": "https://www.johnderbyshire.com/Opinions/RadioDerb/2010-06-18.html",
+   "audio": "https://www.johnderbyshire.com/Opinions/RadioDerb/SoundFiles/2010-06-18.mp3",
+   "mime": "audio/mpeg",
+   "length": 20498253,
+   "pubDate": "Sat, 12 Dec 2026 17:41:43 +0000"
   }
  ],
  "skipped": [],
@@ -233,6 +256,7 @@
   "2009-01-16",
   "2012-10-06",
   "2015-06-13",
-  "2010-06-04"
+  "2010-06-04",
+  "2010-06-18"
  ]
 }
