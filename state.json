@@ -284,6 +284,25 @@
    "mime": "audio/mpeg",
    "length": 33003249,
    "pubDate": "Sat, 26 Dec 2026 09:22:26 +0000"
+  },
+  {
+   "date": "2024-03-15",
+   "guid": "radio-derb-rerun-2024-03-15-c1",
+   "title": "Mar 15, 2024: Have the Irish had enough Woke?, Make Portugal great again!, EUTO, not NATO\u2026",
+   "topics": [
+    "Have the Irish had enough Woke?",
+    "Make Portugal great again!",
+    "EUTO, not NATO",
+    "Firefighters and the DMV Lady",
+    "Woking Turandot",
+    "Cease-fires are humbug",
+    "Send Haitians home\u00a0\u2026 to francophone Africa"
+   ],
+   "page": "https://www.johnderbyshire.com/Opinions/RadioDerb/2024-03-15.html",
+   "audio": "https://www.johnderbyshire.com/Opinions/RadioDerb/SoundFiles/2024-03-15.mp3",
+   "mime": "audio/mpeg",
+   "length": 66318719,
+   "pubDate": "Sat, 02 Jan 2027 09:51:40 +0000"
   }
  ],
  "skipped": [],
@@ -301,6 +320,7 @@
   "2010-06-04",
   "2010-06-18",
   "2024-01-26",
-  "2018-07-27"
+  "2018-07-27",
+  "2024-03-15"
  ]
 }
